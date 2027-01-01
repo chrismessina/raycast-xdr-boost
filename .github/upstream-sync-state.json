@@ -1,10 +1,10 @@
 {
-  "upstream_commit": "c4883d5efd4d6d680397acf89480012099daaf8b",
-  "synced_at": "2026-11-22T00:27:11Z",
+  "upstream_commit": "5704699ec8178415e3d8de45735c0d7af327602b",
+  "synced_at": "2027-01-01T17:36:33Z",
   "files": {
     ".gitignore": "ee8b3ec42e725226dad4c2b16169191fa8abd958",
     ".prettierrc": "3fb08e968934016b56874c5cb9171b9ac10e1ff3",
-    "CHANGELOG.md": "578bebbdee2d9b4e4cf403c93b022f11313712a3",
+    "CHANGELOG.md": "666f57bc9904b2ed0817e63bf6b95c7d44d2ac34",
     "NOTICE.md": "90c471f75023d051e53c329f02bcfc1dfe6984fd",
     "README.md": "47fbfc323c8ba6345f7d19dcaca556c768e267a6",
     "ai.yaml": "53743453879cd28a71fe2e33f20dd7dda352f60b",
@@ -32,7 +32,7 @@
     "src/lib/__tests__/intent.test.ts": "b24d6de8818c42eea1c0db0d05b85ca7e9b95fa5",
     "src/lib/__tests__/keepalive.test.ts": "84687e8abc61c91bd05969c57104cc66b04414bf",
     "src/lib/__tests__/levels.test.ts": "608d3ff8d95f7603535545e94cb070d546214860",
-    "src/lib/__tests__/protocol.test.ts": "2b949e7648f3e33eb83fa13f5d1a17d14b00e85b",
+    "src/lib/__tests__/protocol.test.ts": "c44e109a8d604095502f2b3d346e826136a30eac",
     "src/lib/control.ts": "49945d585993d50283a8f82ccc68af1d92f237c5",
     "src/lib/displays.ts": "6b761c33cddc79e900e0ab29d3dfb00fa42dabed",
     "src/lib/helper.ts": "6d86386248bda1e1dfbfb6a386b079222fd43219",
@@ -44,7 +44,7 @@
     "src/lib/log.ts": "b999fddc8b91e9b85a8d61ea5e88de8d2d1b543e",
     "src/lib/no-view.ts": "4268393d87b1ba24fe9d89dbe1634a2326c88916",
     "src/lib/notify.ts": "20218def8db6a7645ff7d1415260d7da4b48a2f1",
-    "src/lib/protocol.ts": "400ca8cace0154ddf7c68feb70786912f87bb2bc",
+    "src/lib/protocol.ts": "b475c81c57df9a52907f9d92e3f9cd14faf9aaa1",
     "src/menu-bar.tsx": "f3cc441a2a0db13821b0aa6cca2a152642c8cb09",
     "src/quick-set-boost.ts": "2591c960e29acc9ec0096bff935e079b9664c015",
     "src/set-boost.tsx": "97524eee75310e8fd0da17e58a11b79f9096090f",
@@ -54,9 +54,9 @@
     "swift/Package.resolved": "f637727ac4cf79319bba576bae056f55a38335fa",
     "swift/Package.swift": "901d26fcdb74ff5b62fd03ff3263f1bc04d80a6f",
     "swift/Sources/XDRBoostHelper/Booster.swift": "f06d16be7ce83dbc33401bbea15ad0e9a715865e",
-    "swift/Sources/XDRBoostHelper/Curve.swift": "c86c8a77a15221385603d4ce2d74ba5997e63f09",
+    "swift/Sources/XDRBoostHelper/Curve.swift": "17ac33da69aea3e59470df6e5089fc9c8f9e42c6",
     "swift/Sources/XDRBoostHelper/EDRView.swift": "6deb573c4452c0705a52911e7ef17196a900d754",
-    "swift/Sources/XDRBoostHelper/Exports.swift": "4f48063964cc09e10aeaf509155b3bfa91146387",
+    "swift/Sources/XDRBoostHelper/Exports.swift": "ea4be67ca08f79fbb2def01b53ac946942eccd6c",
     "tsconfig.json": "7fc8c075d735465d0994cab72250596a229d657b"
   }
 }
